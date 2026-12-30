@@ -1,0 +1,17 @@
+name: taza_sabji_wala
+description: Gujarati voice assistant for daily vegetable prices.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_tts: 4.2.0
+  speech_to_text: 7.0.0
+  wakelock_plus: 1.2.8
+  url_launcher: 6.3.1
+  flutter_local_notifications: 17.2.4
+  timezone: 0.9.4
+flutter:
+  uses-material-design: true
